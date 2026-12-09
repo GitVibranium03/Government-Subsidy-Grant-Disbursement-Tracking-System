@@ -446,4 +446,5 @@ Apply [V17](src/main/resources/db/migration/V17__phase11_operations.sql) after V
 
 Run the operational workflow with `mvn -Dtest=BeneficiaryPortalIntegrationTest test`. After building the frontend and setting `CHROME_BINARY` and `PLAYWRIGHT_MODULE`, run the browser checks with `mvn -Dsgdts.beneficiary.browser=true -Dsgdts.browser=true verify`.
 #   G o v e r n m e n t - S u b s i d y - G r a n t - D i s b u r s e m e n t - T r a c k i n g - S y s t e m  
+ #   G o v e r n m e n t - S u b s i d y - G r a n t - D i s b u r s e m e n t - T r a c k i n g - S y s t e m  
  
